@@ -1,0 +1,10 @@
+tensorflow
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+nltk
+imbalanced-learn
+xgboost
+langid
